@@ -1,6 +1,6 @@
 {
   "id": "desarmar_aprimorado",
-  "name": "Desarmer Aprimorado",
+  "name": "Desarmar Aprimorado",
   "type": "poder_geral",
   "sub_type": "poder_de_combate",
   "description": "Você recebe +2 em testes de ataque para desarmar. Quando desarma uma criatura, pode gastar 1 PM para arremessar a arma dela para longe. Para definir onde a arma cai, role 1d8 para a direção (sendo “1\" diretamente à sua frente “2\" à frente e à direita e assim por diante, em sentido horário) e 1d6 para a distância (medida em quadrados de 1,5m a partir da criatura desarmada).",
