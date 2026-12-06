@@ -3,7 +3,7 @@
   "name": "Golpe de Raspão",
   "type": "habilidade_de_classe",
   "sub_type": "poder_de_guerreiro",
-  "description": "Quando erra um ataque, você pode gastar 1 PM. Se fizer isso, causa 1d8 pontos de dano (do tipo da arma) no alvo do ataque.",
+  "description": "Uma vez por rodada, quando erra um ataque, você pode gastar 2 PM. Se fizer isso, causa metade do dano que causaria (ignorando efeitos que se aplicariam caso o ataque acertasse).",
   "requirements": [
     {
       "type": "attack_type",
@@ -13,14 +13,14 @@
   ],
   "effects": [
     {
-      "type": "damage_bonus",
-      "value": "1d8"
+      "type": "half_damage_on_miss",
+      "frequency": "uma_vez_por_rodada"
     }
   ],
   "costs": [
     {
-    "value": 1,
-    "type": "PM"
+      "value": 2,
+      "type": "PM"
     }
   ]
 }

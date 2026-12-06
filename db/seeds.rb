@@ -260,8 +260,10 @@ module Tormenta20
         import_json_files(
           "equipamentos/armas",
           Models::Arma,
-          %i[id name category price damage damage_type critical range weight properties description],
+          %i[id name category price damage damage_type critical range purpose grip weight properties description],
           transform: lambda { |data|
+            data[:purpose]     ||= data.delete(:proposito)
+            data[:grip]        ||= data.delete(:empunhadura)
             data[:category]    ||= PROFICIENCIA_TO_CATEGORY[data.delete(:proficiencia).to_s]
             data[:price]       ||= data.delete(:preco)
             data[:damage]      ||= data.delete(:dano)

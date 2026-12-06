@@ -9,11 +9,6 @@
       "type": "character_lvl",
       "sub_type": "hard",
       "value": 11
-    },
-    {
-      "type": "feature",
-      "sub_type": "hard",
-      "id": "durao"
     }
   ],
   "effects": [
