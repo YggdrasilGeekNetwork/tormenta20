@@ -437,7 +437,8 @@ def seed_armas(db)
     properties = [data["habilidades"], data["especial"]].flatten.compact
 
     db.execute(
-      "INSERT OR REPLACE INTO armas (id, name, category, price, damage, damage_type, critical, range, purpose, grip, weight, properties, description, livro_id) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)",
+      "INSERT OR REPLACE INTO armas (id, name, category, price, damage, damage_type, critical, range, purpose, grip, " \
+      "weight, properties, description, livro_id) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)",
       [
         data["id"],
         data["name"],
