@@ -100,6 +100,25 @@ module Tormenta20
         !range.nil?
       end
 
+      # Melee weapon (attacks with Luta), even when it can be thrown (adaga, lança, machadinha…).
+      #
+      # @return [Boolean]
+      def melee?
+        purpose ? purpose == "corpo_a_corpo" : range.nil?
+      end
+
+      # Melee weapon that can also be thrown: it has a range but its purpose is melee.
+      #
+      # @return [Boolean]
+      def throwable?
+        melee? && !range.nil? && Array(properties).any? { |p| p.is_a?(Hash) && (p["arremessavel"] || p[:arremessavel]) }
+      end
+
+      # @return [Boolean] true if the weapon needs both hands
+      def two_handed?
+        grip == "duas_maos"
+      end
+
       # Convert the weapon to a hash representation.
       #
       # @return [Hash] Hash with all weapon attributes (nil values excluded)

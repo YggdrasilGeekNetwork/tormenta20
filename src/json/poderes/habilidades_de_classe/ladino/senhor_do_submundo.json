@@ -1,0 +1,32 @@
+{
+  "id": "senhor_do_submundo",
+  "name": "Senhor do Submundo",
+  "type": "habilidade_de_classe",
+  "sub_type": "poder_de_ladino",
+  "description": "Você é uma figura sombria e sua mera presença incita medo e respeito. Você recebe +5 em Intimidação e imunidade a medo. Além disso, quando você fica adjacente a outra criatura (independente de quem tenha se movido), você pode deixá-la apavorada e desprevenida por 1 rodada. Uma mesma criatura só pode ser afetada por este poder uma vez por cena.",
+  "requirements": [
+    {
+      "type": "character_lvl",
+      "sub_type": "hard",
+      "value": 17
+    },
+    {
+      "type": "skill_training",
+      "sub_type": "hard",
+      "skill": "intimidacao"
+    }
+  ],
+  "effects": [
+    {
+      "type": "skill_improvement",
+      "skill": "intimidacao",
+      "value": 5
+    },
+    {
+      "type": "immunity",
+      "value": "medo"
+    }
+  ],
+  "costs": null,
+  "livro": "herois_de_arton"
+}

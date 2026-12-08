@@ -3,14 +3,26 @@
   "name": "Oportunismo",
   "type": "habilidade_de_classe",
   "sub_type": "poder_de_ladino",
-  "description": "Você recebe +2 em testes de ataque contra inimigos que já sofreram dano desde seu último turno.",
-  "requirements": null,
-  "effects": [
+  "description": "Uma vez por rodada, quando um inimigo adjacente sofre dano de um de seus aliados, você pode gastar 2 PM para fazer um ataque corpo a corpo contra este inimigo.",
+  "requirements": [
     {
-      "type": "attack_improvement",
-      "value": 2,
-      "requirement": "o_alvo_ja_deve_ter_sofrido_dano"
+      "type": "character_lvl",
+      "sub_type": "hard",
+      "value": 6
     }
   ],
-  "costs": null
+  "effects": [
+    {
+      "type": "extra_attack",
+      "attack": "corpo_a_corpo",
+      "frequency": "uma_vez_por_rodada",
+      "requirement": "inimigo_adjacente_sofre_dano_de_um_aliado"
+    }
+  ],
+  "costs": [
+    {
+      "value": 2,
+      "type": "PM"
+    }
+  ]
 }

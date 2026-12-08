@@ -3,9 +3,9 @@
   "name": "Durão",
   "type": "habilidade_de_classe",
   "sub_type": "poder_de_guerreiro",
-  "description": "A partir do 3ª nível, sua rijeza muscular permite que você absorva ferimentos. Sempre que sofre dano, você pode gastar 2 PM para reduzir esse dano à metade.",
+  "description": "A partir do 3º nível, sua rijeza muscular permite que você absorva ferimentos. Sempre que sofre dano, você pode gastar 3 PM para reduzir esse dano à metade.",
   "requirements": [
-     {
+    {
       "type": "character_lvl",
       "sub_type": "hard",
       "value": 3
@@ -23,8 +23,8 @@
   ],
   "costs": [
     {
-    "value": 2,
-    "type": "PM"
+      "value": 3,
+      "type": "PM"
     }
   ]
 }

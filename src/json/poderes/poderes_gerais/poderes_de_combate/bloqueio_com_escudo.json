@@ -1,6 +1,6 @@
 {
   "id": "bloqueio_com_escudo",
-  "name": "BLoqueio Com Escudo",
+  "name": "Bloqueio com Escudo",
   "type": "poder_geral",
   "sub_type": "poder_de_combate",
   "description": "Quando é atingido por um ataque, habilidade ou magia, você pode gastar 1 PM para receber resistência a dano contra este ataque igual ao bônus na Defesa que seu escudo fornece. Você só pode usar este poder se estiver usando um escudo.",

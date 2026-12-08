@@ -1,0 +1,17 @@
+{
+  "id": "bombardeiro_furtivo",
+  "name": "Bombardeiro Furtivo",
+  "type": "habilidade_de_classe",
+  "sub_type": "poder_de_ladino",
+  "description": "Você pode usar Ataque Furtivo ao utilizar preparados alquímicos de dano.",
+  "requirements": [
+    {
+      "type": "skill_training",
+      "sub_type": "hard",
+      "skill": "oficio_alquimista"
+    }
+  ],
+  "effects": "ver_texto",
+  "costs": null,
+  "livro": "herois_de_arton"
+}

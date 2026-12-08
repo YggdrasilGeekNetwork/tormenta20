@@ -1,6 +1,6 @@
 {
   "id": "fabricar_item_superior",
-  "name": "Fabriar Item Superior",
+  "name": "Fabricar Item Superior",
   "type": "habilidade_de_classe",
   "sub_type": "poder_de_inventor",
   "description": "No 2º nível, você recebe um item superior com preço de até T$ 2.000 e passa a poder fabricar itens superiores com uma modificação. Veja o Capítulo 3: Equipamento para a lista de modificações.\nNos níveis 4, 6, 8, 10 e 12, você pode substituir esse item por um item superior com duas, três, quatro, cinco e seis modificações, respectivamente, e passa a poder fabricar itens superiores com essa quantidade de modificações. O item do 4º nível tem limite de preço de T$ 5.000. Os demais itens não possuem limitação de preço.\nConsidera-se que você estava trabalhando nos itens e você não gasta dinheiro ou tempo neles (mas gasta em itens que fabricar futuramente).",

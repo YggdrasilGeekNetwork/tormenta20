@@ -1,0 +1,22 @@
+{
+  "id": "contatos_no_submundo",
+  "name": "Contatos no Submundo",
+  "type": "habilidade_de_classe",
+  "sub_type": "poder_de_ladino",
+  "description": "Quando chega em uma comunidade equivalente a uma vila ou maior, você pode gastar 2 PM para fazer um teste de Carisma (CD 10). Se passar, enquanto estiver nessa comunidade, recebe +5 em testes de Investigação para interrogar, pode comprar itens mundanos, poções e pergaminhos com 20% de desconto (não cumulativo com barganha e outros descontos) e, de acordo com o mestre, tem acesso a itens e serviços proibidos (como armas de pólvora e venenos).",
+  "requirements": null,
+  "effects": [
+    {
+      "type": "skill_improvement",
+      "skill": "investigacao",
+      "value": 5,
+      "requirement": "interrogar_na_comunidade"
+    }
+  ],
+  "costs": [
+    {
+      "value": 2,
+      "type": "PM"
+    }
+  ]
+}

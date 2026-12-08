@@ -1,0 +1,11 @@
+{
+  "id": "investida_rasteira",
+  "name": "Investida Rasteira",
+  "type": "habilidade_de_classe",
+  "sub_type": "poder_de_ladino",
+  "description": "Se você acertar um ataque corpo a corpo contra uma criatura que sofreu uma investida desde a última rodada, ela fica desprevenida por 1 rodada e caída (Reflexos CD Des evita).",
+  "requirements": null,
+  "effects": "ver_texto",
+  "costs": null,
+  "livro": "herois_de_arton"
+}

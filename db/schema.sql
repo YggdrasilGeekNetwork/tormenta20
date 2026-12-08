@@ -217,6 +217,8 @@ CREATE TABLE IF NOT EXISTS armas (
   damage_type TEXT,
   critical TEXT,
   range TEXT,
+  purpose TEXT,  -- corpo_a_corpo | distancia
+  grip TEXT,     -- leve | uma_mao | duas_maos
   weight REAL,
   properties JSON DEFAULT '[]',
   description TEXT,

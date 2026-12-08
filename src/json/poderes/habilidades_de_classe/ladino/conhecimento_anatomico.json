@@ -1,0 +1,17 @@
+{
+  "id": "conhecimento_anatomico",
+  "name": "Conhecimento Anatômico",
+  "type": "habilidade_de_classe",
+  "sub_type": "poder_de_ladino",
+  "description": "Contra humanoides, os dados do seu Ataque Furtivo aumentam em um passo.",
+  "requirements": [
+    {
+      "type": "skill_training",
+      "sub_type": "hard",
+      "skill": "cura"
+    }
+  ],
+  "effects": "ver_texto",
+  "costs": null,
+  "livro": "herois_de_arton"
+}

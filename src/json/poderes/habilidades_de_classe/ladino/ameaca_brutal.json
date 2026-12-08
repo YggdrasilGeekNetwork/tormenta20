@@ -1,0 +1,18 @@
+{
+  "id": "ameaca_brutal",
+  "name": "Ameaça Brutal",
+  "type": "habilidade_de_classe",
+  "sub_type": "poder_de_ladino",
+  "description": "Se fizer um teste de Intimidação para assustar uma criatura na qual tenha causado dano desde a última rodada, você recebe +5 no teste e ela fica apavorada se você passar por 5 ou mais (em vez de 10 ou mais).",
+  "requirements": null,
+  "effects": [
+    {
+      "type": "skill_improvement",
+      "skill": "intimidacao",
+      "value": 5,
+      "requirement": "assustar_criatura_em_que_causou_dano_desde_a_ultima_rodada"
+    }
+  ],
+  "costs": null,
+  "livro": "herois_de_arton"
+}

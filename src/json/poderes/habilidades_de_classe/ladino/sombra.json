@@ -3,7 +3,7 @@
   "name": "Sombra",
   "type": "habilidade_de_classe",
   "sub_type": "poder_de_ladino",
-  "description": "Você recebe +2 em Furtividade. Além disso, pode se mover com seu deslocamento normal enquanto usa Furtividade sem sofrer penalidades no teste de perícia.",
+  "description": "Você recebe +2 em Furtividade, não sofre penalidade em testes de Furtividade por se mover no seu deslocamento normal e reduz a penalidade por atacar e fazer outras ações chamativas para –10.",
   "requirements": [
     {
       "type": "skill_training",

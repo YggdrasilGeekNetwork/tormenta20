@@ -3,7 +3,7 @@
   "name": "Mão na Boca",
   "type": "habilidade_de_classe",
   "sub_type": "poder_de_ladino",
-  "description": "Você recebe +2 em testes de agarrar. Quando faz um ataque furtivo contra uma criatura desprevenida, você pode fazer um teste de agarrar como uma ação livre. Se agarrar a criatura, ela não poderá falar enquanto estiver agarrada.",
+  "description": "Você recebe +2 em testes de agarrar. Quando acerta um ataque furtivo contra uma criatura desprevenida, você pode fazer um teste de agarrar como uma ação livre. Se agarrar a criatura, ela não poderá falar enquanto estiver agarrada.",
   "requirements": [
     {
       "type": "skill_training",

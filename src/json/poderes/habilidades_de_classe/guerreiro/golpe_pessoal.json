@@ -3,28 +3,174 @@
   "name": "Golpe Pessoal",
   "type": "habilidade_de_classe",
   "sub_type": "poder_de_guerreiro",
-  "description": "Quando faz um ataque, você pode desferir seu Golpe Pessoal, uma manobra única, com efeitos determinados por você. Você constrói o seu Golpe Pessoal escolhendo efeitos da lista a seguir. Cada efeito possui um custo; a soma   deles será o custo do Golpe Pessoal (mínimo 1 PM e máximo igual ao seu nível). O Golpe Pessoal só pode ser usado com um tipo de arma específico (por exemplo, apenas espadas longas). Quando sobe de nível, você pode reconstruir seu Golpe Pessoal e alterar a arma que ele usa. Você pode escolher este poder outras vezes para golpes diferentes.",
-  "requirements": null,
+  "description": "Quando faz um ataque, você pode desferir seu Golpe Pessoal, uma técnica única, com efeitos determinados por você. Você constrói seu Golpe Pessoal escolhendo efeitos da lista a seguir. Cada efeito possui um custo; a soma deles será o custo do Golpe Pessoal (mínimo 1 PM). O Golpe Pessoal só pode ser usado com uma arma específica (por exemplo, apenas espadas longas). Quando sobe de nível, você pode reconstruir seu Golpe Pessoal e alterar a arma que ele usa. Você pode escolher este poder outras vezes para golpes diferentes e não pode gastar mais PM em golpes pessoais em uma mesma rodada do que seu limite de PM.",
+  "requirements": [
+    {
+      "type": "character_lvl",
+      "sub_type": "hard",
+      "value": 5
+    }
+  ],
   "effects": {
     "options": [
-      { "id": "preciso", "name": "Preciso", "cost": 1, "description": "+2 no ataque" },
-      { "id": "penetrante", "name": "Penetrante", "cost": 1, "description": "Ignora resistência" },
-      { "id": "brutal", "name": "Brutal", "cost": 1, "description": "+1 dado de dano" },
-      { "id": "qualquer_arma", "name": "Qualquer Arma", "cost": 1, "description": "Funciona com qualquer arma" },
-      { "id": "teleguiado", "name": "Teleguiado", "cost": 1, "description": "Alvo não pode esquivar" },
-      { "id": "impactante", "name": "Impactante", "cost": 1, "description": "Empurra o alvo 1,5m" },
-      { "id": "a_distancia", "name": "À Distância", "cost": 1, "description": "Alcance curto" },
-      { "id": "destruidor", "name": "Destruidor", "cost": 2, "description": "+1 no multiplicador de crítico" },
-      { "id": "letal", "name": "Letal", "cost": 2, "description": "+2 na margem de ameaça" },
-      { "id": "elemental", "name": "Elemental", "cost": 2, "description": "+2d6 dano elementar" },
-      { "id": "atordoante", "name": "Atordoante", "cost": 2, "description": "Alvo faz Fort ou fica atordoado" },
-      { "id": "conjurador", "name": "Conjurador", "cost": 2, "description": "Combina com magia" },
-      { "id": "amplo", "name": "Amplo", "cost": 3, "description": "Afeta todos em alcance curto" },
-      { "id": "lento", "name": "Lento", "cost": -1, "description": "Ação completa em vez de padrão" },
-      { "id": "sacrificio", "name": "Sacrifício", "cost": -2, "description": "Paga com PV em vez de PM" },
-      { "id": "perto_da_morte", "name": "Perto da Morte", "cost": -2, "description": "Só funciona com PV ≤ metade" }
+      {
+        "id": "amplo",
+        "name": "Amplo",
+        "cost": 3,
+        "description": "Seu ataque atinge todas as criaturas em alcance curto (incluindo aliados, mas não você mesmo). Faça um único teste de ataque e compare com a Defesa de cada criatura."
+      },
+      {
+        "id": "atordoante",
+        "name": "Atordoante",
+        "cost": 2,
+        "description": "Uma criatura que sofra dano do ataque fica atordoada por uma rodada (apenas uma vez por cena; Fortitude CD For anula)."
+      },
+      {
+        "id": "brutal",
+        "name": "Brutal",
+        "cost": 1,
+        "description": "Fornece um dado extra de dano do mesmo tipo."
+      },
+      {
+        "id": "conjurador",
+        "name": "Conjurador",
+        "cost": 1,
+        "description": "Custo da magia + 1 PM. Escolha uma magia de 1º ou 2º círculos que tenha como alvo uma criatura ou que afete uma área. Se acertar seu golpe, você lança a magia como uma ação livre, tendo como alvo a criatura atingida ou como centro de sua área o ponto atingido pelo ataque."
+      },
+      {
+        "id": "destruidor",
+        "name": "Destruidor",
+        "cost": 2,
+        "description": "Aumenta o multiplicador de crítico em +1."
+      },
+      {
+        "id": "a_distancia",
+        "name": "Distante",
+        "cost": 1,
+        "description": "Aumenta o alcance em um passo (de corpo a corpo para curto, médio e longo). Outras características não mudam."
+      },
+      {
+        "id": "elemental",
+        "name": "Elemental",
+        "cost": 2,
+        "description": "Causa +2d6 pontos de dano de ácido, eletricidade, fogo ou frio. Pode ser escolhido mais vezes, por +2 PM a cada vez."
+      },
+      {
+        "id": "impactante",
+        "name": "Impactante",
+        "cost": 1,
+        "description": "Empurra o alvo 1,5m para cada 10 pontos de dano causado (arredondado para baixo)."
+      },
+      {
+        "id": "letal",
+        "name": "Letal",
+        "cost": 2,
+        "description": "Aumenta a margem de ameaça em +2. Pode ser escolhido duas vezes para aumentar a margem de ameaça em +5."
+      },
+      {
+        "id": "penetrante",
+        "name": "Penetrante",
+        "cost": 1,
+        "description": "Ignora 10 pontos de RD."
+      },
+      {
+        "id": "preciso",
+        "name": "Preciso",
+        "cost": 1,
+        "description": "Quando faz o teste de ataque, você rola dois dados e usa o melhor resultado."
+      },
+      {
+        "id": "qualquer_arma",
+        "name": "Qualquer Arma",
+        "cost": 1,
+        "description": "Você pode usar seu Golpe Pessoal com qualquer tipo de arma."
+      },
+      {
+        "id": "ricocheteante",
+        "name": "Ricocheteante",
+        "cost": 1,
+        "description": "A arma volta para você após o ataque. Só pode ser usado com armas de arremesso."
+      },
+      {
+        "id": "teleguiado",
+        "name": "Teleguiado",
+        "cost": 1,
+        "description": "Ignora penalidades por camuflagem ou cobertura leves."
+      },
+      {
+        "id": "lento",
+        "name": "Lento",
+        "cost": -2,
+        "description": "Seu ataque exige uma ação completa para ser usado."
+      },
+      {
+        "id": "perto_da_morte",
+        "name": "Perto da Morte",
+        "cost": -2,
+        "description": "O ataque só pode ser usado se você estiver com um quarto de seus PV ou menos."
+      },
+      {
+        "id": "sacrificio",
+        "name": "Sacrifício",
+        "cost": -2,
+        "description": "Sempre que usa seu Golpe Pessoal, você perde 10 PV."
+      },
+      {
+        "id": "avanco",
+        "name": "Avanço",
+        "cost": 1,
+        "description": "Você pode percorrer até o seu deslocamento em linha reta antes de desferir o golpe.",
+        "livro": "herois_de_arton"
+      },
+      {
+        "id": "brando",
+        "name": "Brando",
+        "cost": 0,
+        "description": "Seu golpe causa dano não letal.",
+        "livro": "herois_de_arton"
+      },
+      {
+        "id": "carregado",
+        "name": "Carregado",
+        "cost": 1,
+        "description": "Você pode gastar uma ação padrão para energizar seu ataque. Se você fizer isso e atacar até a próxima rodada, seu ataque causa +2d8 pontos de dano.",
+        "livro": "herois_de_arton"
+      },
+      {
+        "id": "sequencial",
+        "name": "Sequencial",
+        "cost": 2,
+        "description": "Seu golpe causa +1d6 pontos de dano. A cada vez que você acerta o golpe na mesma cena, esse bônus aumenta em um passo.",
+        "livro": "herois_de_arton"
+      },
+      {
+        "id": "sifao",
+        "name": "Sifão",
+        "cost": 2,
+        "description": "Você recebe 1 PM temporário para cada 10 pontos da rolagem de dano. Você pode receber um máximo de PM temporários por cena igual ao seu nível e eles desaparecem no fim da cena.",
+        "livro": "herois_de_arton"
+      },
+      {
+        "id": "golpe_de_abertura",
+        "name": "Golpe de Abertura",
+        "cost": -2,
+        "description": "Seu golpe só pode ser usado em seu primeiro turno do combate.",
+        "livro": "herois_de_arton"
+      },
+      {
+        "id": "truque_secreto",
+        "name": "Truque Secreto",
+        "cost": -2,
+        "description": "Seu golpe só pode ser usado uma vez contra cada alvo por cena.",
+        "livro": "herois_de_arton"
+      }
     ],
-    "elemental_types": ["fogo", "frio", "eletricidade", "acido", "sonico", "luz", "trevas"]
+    "elemental_types": [
+      "acido",
+      "eletricidade",
+      "fogo",
+      "frio"
+    ]
   },
   "costs": null
 }

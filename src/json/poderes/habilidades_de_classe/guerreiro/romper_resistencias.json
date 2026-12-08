@@ -3,7 +3,7 @@
   "name": "Romper Resistências",
   "type": "habilidade_de_classe",
   "sub_type": "poder_de_guerreiro",
-  "description": "Quando faz um Ataque Especial, você pode gastar 2 PM adicionais para ignorar qualquer resistência a dano de uma criatura.",
+  "description": "Quando faz um Ataque Especial, você pode gastar 1 PM adicional para ignorar 10 pontos de redução de dano.",
   "requirements": [
     {
       "type": "fearute_actived",
@@ -14,13 +14,13 @@
   "effects": [
     {
       "type": "ingore_RD",
-      "RD": "qualquer"
+      "value": 10
     }
   ],
   "costs": [
     {
-    "value": 2,
-    "type": "PM"
+      "value": 1,
+      "type": "PM"
     }
   ]
 }

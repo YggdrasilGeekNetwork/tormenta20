@@ -3,17 +3,12 @@
   "name": "Gatuno",
   "type": "habilidade_de_classe",
   "sub_type": "poder_de_ladino",
-  "description": "Você recebe +2 em Atletismo. Quando escala, avança seu deslocamento normal, em vez de metade dele.",
-  "requirements": [
-    {
-      "type": "skill_training",
-      "sub_type": "hard",
-      "skill": "atletismo"
-    }
-  ],
+  "description": "Você recebe +2 em Atletismo. Quando escala, não fica desprevenido e avança seu deslocamento normal, em vez de metade dele.",
+  "requirements": null,
   "effects": [
     {
       "type": "skill_improvement",
+      "skill": "atletismo",
       "value": 2
     }
   ],

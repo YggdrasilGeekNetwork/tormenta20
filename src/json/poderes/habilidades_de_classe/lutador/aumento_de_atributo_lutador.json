@@ -3,7 +3,7 @@
   "name": "Aumento de Atributo",
   "type": "habilidade_de_classe",
   "sub_type": "poder_de_lutador",
-  "description": "Você recebe +2 em um atributo a sua escolha. Você pode escolher este poder várias vezes. A partir da segunda vez que escolhê-lo para o mesmo atributo, o aumento diminui para +1.",
+  "description": "Você recebe +1 em um atributo. Você pode escolher este poder várias vezes, mas apenas uma vez por patamar para um mesmo atributo.",
   "requirements": null,
   "effects": [
     {

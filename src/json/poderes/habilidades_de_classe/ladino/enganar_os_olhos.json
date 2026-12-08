@@ -1,0 +1,11 @@
+{
+  "id": "enganar_os_olhos",
+  "name": "Enganar os Olhos",
+  "type": "habilidade_de_classe",
+  "sub_type": "poder_de_ladino",
+  "description": "Quando você faz um teste de Acrobacia para passar por inimigo, a criatura o considera invisível por 1 rodada (Reflexos CD Des evita).",
+  "requirements": null,
+  "effects": "ver_texto",
+  "costs": null,
+  "livro": "herois_de_arton"
+}
