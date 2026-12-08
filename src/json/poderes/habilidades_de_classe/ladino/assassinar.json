@@ -5,7 +5,7 @@
   "sub_type": "poder_de_ladino",
   "description": "Você pode gastar uma ação de movimento e 3 PM para analisar uma criatura em alcance curto. Até o fim de seu próximo turno, seu primeiro Ataque Furtivo que causar dano a ela tem seus dados de dano extras dessa habilidade dobrados.",
   "requirements": [
-     {
+    {
       "type": "character_lvl",
       "sub_type": "hard",
       "value": 5
@@ -25,11 +25,11 @@
   ],
   "costs": [
     {
-    "value": 1,
-    "type": "PM"
+      "value": 3,
+      "type": "PM"
     },
     {
-    "type": "acao_de_movimento"
+      "type": "acao_de_movimento"
     }
   ]
 }

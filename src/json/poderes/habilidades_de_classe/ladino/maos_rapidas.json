@@ -3,7 +3,7 @@
   "name": "Mãos Rápidas",
   "type": "habilidade_de_classe",
   "sub_type": "poder_de_ladino",
-  "description": "Ao fazer um teste de Ladinagem para abrir fechaduras, ocultar item, punga ou sabotar, você pode pagar 1 PM para fazê-lo como uma ação livre.",
+  "description": "Uma vez por rodada, ao fazer um teste de Ladinagem para abrir fechaduras, ocultar item, punga ou sabotar, você pode pagar 1 PM para fazê-lo como uma ação livre.",
   "requirements": [
     {
       "type": "attr_value",
@@ -26,8 +26,8 @@
   ],
   "costs": [
     {
-    "value": 1,
-    "type": "PM"
+      "value": 1,
+      "type": "PM"
     }
   ]
 }

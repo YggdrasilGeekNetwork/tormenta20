@@ -1,0 +1,37 @@
+{
+  "id": "rei_do_crime",
+  "name": "Rei do Crime",
+  "type": "habilidade_de_classe",
+  "sub_type": "poder_de_ladino",
+  "description": "Você é uma lenda dos becos e das tavernas, e todos querem lhe servir para ter uma chance de progredir no submundo. Uma vez por cena, você pode gastar 6 PM para invocar 2d4+2 assassinos capangas em espaços desocupados em alcance curto. Os assassinos possuem deslocamento 9m, Defesa 17, dano 1d6+5 de corte cada e Ataque Furtivo +4d6. Uma vez por rodada, quando você é alvo de um efeito, pode sacrificar um capanga adjacente para ignorar o efeito.",
+  "requirements": [
+    {
+      "type": "character_lvl",
+      "sub_type": "hard",
+      "value": 17
+    },
+    {
+      "type": "feature",
+      "sub_type": "hard",
+      "id": "chefe_de_gangue"
+    },
+    {
+      "type": "feature",
+      "sub_type": "hard",
+      "id": "contatos_no_submundo"
+    },
+    {
+      "type": "feature",
+      "sub_type": "hard",
+      "id": "mente_criminosa"
+    }
+  ],
+  "effects": "ver_texto",
+  "costs": [
+    {
+      "value": 6,
+      "type": "PM"
+    }
+  ],
+  "livro": "herois_de_arton"
+}

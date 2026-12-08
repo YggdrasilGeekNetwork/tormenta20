@@ -1,0 +1,42 @@
+{
+  "id": "mestre_assassino",
+  "name": "Mestre Assassino",
+  "type": "habilidade_de_classe",
+  "sub_type": "poder_de_ladino",
+  "description": "Quando usa Assassinar, você pode gastar +2 PM para: usar esse poder como uma ação livre; rolar dois dados no teste de ataque contra a criatura analisada e usar o melhor resultado; ignorar a imunidade a acertos críticos da criatura analisada. Você pode usar quantos desses modificadores quiser (desde que pague por eles!). Assim, se gastar +6 PM, você usa Assassinar como ação livre, rola dois dados no teste de ataque e afeta criaturas imunes.",
+  "requirements": [
+    {
+      "type": "character_lvl",
+      "sub_type": "hard",
+      "value": 11
+    },
+    {
+      "type": "skill_training",
+      "sub_type": "hard",
+      "skill": "cura"
+    },
+    {
+      "type": "skill_training",
+      "sub_type": "hard",
+      "skill": "percepcao"
+    },
+    {
+      "type": "feature",
+      "sub_type": "hard",
+      "id": "assassinar"
+    },
+    {
+      "type": "feature",
+      "sub_type": "hard",
+      "id": "ataque_furtivo_letal"
+    }
+  ],
+  "effects": "ver_texto",
+  "costs": [
+    {
+      "value": 2,
+      "type": "PM"
+    }
+  ],
+  "livro": "herois_de_arton"
+}

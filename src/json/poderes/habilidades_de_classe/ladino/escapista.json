@@ -3,7 +3,7 @@
   "name": "Escapista",
   "type": "habilidade_de_classe",
   "sub_type": "poder_de_ladino",
-  "description": "Você recebe +5 em testes de Acrobacia para escapar e em testes para resistir a efeitos que restrinjam seu movimento, como a manobra agarrar e a magia Amarras Etéreas.",
+  "description": "Você recebe +5 em testes de Acrobacia para escapar, passar por espaço apertado e passar por inimigo e em testes para resistir a efeitos de movimento.",
   "requirements": null,
   "effects": [
     {

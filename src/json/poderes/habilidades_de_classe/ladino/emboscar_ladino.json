@@ -3,7 +3,7 @@
   "name": "Emboscar",
   "type": "habilidade_de_classe",
   "sub_type": "poder_de_ladino",
-  "description": "Você pode gastar 2 PM para realizar uma ação padrão adicional em seu turno. Você só pode usar este poder na primeira rodada de um combate.",
+  "description": "Na primeira rodada de cada combate, você pode gastar 2 PM para executar uma ação padrão adicional em seu turno.",
   "requirements": [
     {
       "type": "skill_training",

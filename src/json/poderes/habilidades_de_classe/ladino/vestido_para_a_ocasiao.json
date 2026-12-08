@@ -1,0 +1,33 @@
+{
+  "id": "vestido_para_a_ocasiao",
+  "name": "Vestido Para a Ocasião",
+  "type": "habilidade_de_classe",
+  "sub_type": "poder_de_ladino",
+  "description": "Se estiver usando um traje da corte ou de viajante, você pode gastar uma ação completa e 1 PM para transformar esse item em outro item de vestuário mundano até o fim da cena. Isso fornece +5 em testes de Enganação para disfarce, além dos benefícios do novo item.",
+  "requirements": [
+    {
+      "type": "skill_training",
+      "sub_type": "hard",
+      "skill": "enganacao"
+    }
+  ],
+  "effects": [
+    {
+      "type": "skill_improvement",
+      "skill": "enganacao",
+      "value": 5,
+      "requirement": "disfarce",
+      "duration": "cena"
+    }
+  ],
+  "costs": [
+    {
+      "value": 1,
+      "type": "PM"
+    },
+    {
+      "type": "acao_completa"
+    }
+  ],
+  "livro": "herois_de_arton"
+}

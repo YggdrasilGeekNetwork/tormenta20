@@ -3,7 +3,7 @@
   "name": "Mente Criminosa",
   "type": "habilidade_de_classe",
   "sub_type": "poder_de_ladino",
-  "description": "Você soma seu bônus de Inteligência em Ladinagem e Furtividade.",
+  "description": "Você soma sua Inteligência em Ladinagem e Furtividade.",
   "requirements": [
     {
       "type": "attr_value",
@@ -16,7 +16,10 @@
     {
       "type": "add_attr_to_skill",
       "attr": "int",
-      "skill": ["ladinagem", "furtividade"]
+      "skill": [
+        "ladinagem",
+        "furtividade"
+      ]
     }
   ],
   "costs": null
